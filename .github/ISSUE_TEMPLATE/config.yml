@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question / Discuss
+    url: https://github.com/system1970/orkestrate-community/discussions
+    about: Q&A and ideas belong in Discussions, not Issues
+  - name: Orkestrate Platform
+    url: https://orkestrate.space
+    about: Try the gateway at orkestrate.space/mcp

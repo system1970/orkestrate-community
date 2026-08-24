@@ -1,0 +1,27 @@
+name: Bug report
+description: Something broken on orkestrate.space or docs
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      placeholder: Expected vs actual. Include gateway tool used (find_agent/start_session etc) if relevant.
+    validations: { required: true }
+  - type: textarea
+    id: repro
+    attributes:
+      label: Repro steps
+      placeholder: "1. find_agent domain:vercel ... 2. start_session ..."
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / request IDs
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I did not include any secrets or keys
+          required: true
